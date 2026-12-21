@@ -1,0 +1,201 @@
+/* The four pages share a single navigation layout. */
+.site-name, h1, h2 { color: #000; }
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 3.625rem;
+    padding: 0 1.75rem;
+    background: white;
+}
+
+.site-name {
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 1.35;
+    padding-block: 0.6rem;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.65rem;
+}
+
+.site-nav a {
+    padding-block: 0.65rem;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.site-nav a[aria-current="page"] { font-weight: 400; }
+.menu-toggle { display: none; }
+
+/* Home */
+main {
+    width: min(72rem, 100% - var(--gutter) * 2);
+    margin-inline: auto;
+    padding-bottom: 5rem;
+}
+
+/* Move the profile and news together, leaving the name centered. */
+.home { --home-inset: clamp(0rem, 15vw - 9rem, 4.5rem); }
+.profile, .news { padding-inline-start: var(--home-inset); }
+
+.home h1 {
+    padding-block: clamp(2rem, 2.5vw, 2.75rem) clamp(3rem, 6.3vw, 5.5rem);
+    text-align: center;
+    font-size: clamp(2.5rem, 4.4vw, 3.75rem);
+    font-weight: 300;
+    line-height: 1.12;
+    letter-spacing: 0.03em;
+}
+
+.profile {
+    display: grid;
+    /* Keep the portrait at a quarter of the original column, up to 268px. */
+    grid-template-columns: min(25% + var(--home-inset) / 4, 16.75rem) minmax(0, 1fr);
+    column-gap: calc(clamp(2rem, 3.25vw, 3rem) + 1.25rem);
+    align-items: start;
+}
+
+.portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.introduction {
+    display: grid;
+    gap: 1rem;
+    padding-top: 0.2rem;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+}
+
+.introduction h2 { font-size: 1em; font-weight: 700; }
+.introduction p a { color: #0000ee; }
+.introduction section a {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.cv-download {
+    display: inline-flex;
+    align-items: center;
+    justify-self: start;
+    gap: 0.45rem;
+    font-weight: 700;
+}
+
+.news {
+    margin-top: clamp(2.75rem, 5.25vw, 4.75rem);
+    font-size: 1.0625rem;
+}
+
+.news h2 {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    font-size: 2rem;
+    font-weight: 300;
+    line-height: 1.3;
+}
+
+.news h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+}
+
+.news ul { list-style: none; }
+.news .news-paper, .news em { color: var(--link); }
+.news li { text-wrap: pretty; }
+.news li + li { margin-top: 0.9rem; }
+
+/* CV, research and teaching */
+.cv, .research, .teaching {
+    max-width: 57rem;
+    padding-top: clamp(2rem, 5vw, 4.0625rem);
+}
+
+.cv { text-align: center; }
+.cv-link {
+    display: inline-block;
+    min-width: 13.125rem;
+    padding: 0.625rem 1.25rem;
+    box-shadow: inset 0 0 0 1px currentColor;
+    font-weight: 700;
+}
+
+.research h2, .teaching h2 {
+    font-size: 1.625rem;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 1.125rem;
+}
+
+.research section + section, .teaching section + section {
+    border-top: 1px solid var(--line);
+    margin-top: 2rem;
+    padding-top: 2rem;
+}
+
+/* Keep each citation in one continuous line of text, wrapping when necessary. */
+.research { max-width: 65rem; }
+.research article + article { margin-top: 1.4rem; }
+.research h3 {
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.65;
+    margin-bottom: 0.18rem;
+    text-wrap: pretty;
+}
+
+.paper-title {
+    font-size: 1.125rem;
+    color: var(--link);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.17em;
+}
+
+a.paper-title:is(:hover, :focus-visible) { text-decoration-thickness: 2px; }
+.coauthors a { white-space: nowrap; }
+.coauthors a:is(:hover, :focus-visible),
+.paper-versions a:is(:hover, :focus-visible) {
+    text-decoration: none;
+    background: #f9eeee;
+}
+.journal cite { font-weight: 700; }
+.paper-versions a { display: inline-block; }
+
+/* Native disclosure controls work offline and with the keyboard. */
+.abstract summary {
+    width: fit-content;
+    padding: 0.125rem 0.35rem 0.125rem 0;
+    color: #51565b;
+    cursor: pointer;
+}
+.abstract summary::marker { font-size: 0.85em; }
+.abstract summary:is(:hover, :focus-visible),
+.abstract[open] summary { color: var(--link); }
+.abstract p {
+    margin-top: 0.25rem;
+    text-wrap: pretty;
+}
+
+/* Let the text use the full column on smaller screens. */
+@media (min-width: 60rem) {
+    .news, .abstract p { width: var(--reading-width, 100%); }
+}
+
+.teaching ul { padding-left: 1.5rem; }
+.teaching li::marker { color: var(--accent); }
+.teaching li + li { margin-top: 0.45rem; }

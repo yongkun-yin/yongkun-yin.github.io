@@ -1,0 +1,76 @@
+@media (max-width: 46rem) {
+    .home h1 { padding-block: 1.65rem 2.25rem; }
+    .profile { grid-template-columns: 1fr; gap: 2rem; }
+    .portrait { width: min(65%, 14rem); margin-inline: auto; }
+    .introduction { padding-top: 0; }
+    .introduction, .news { font-size: 1rem; }
+    .news { margin-top: 2.25rem; }
+    .news h2 { font-size: 1.75rem; margin-bottom: 1rem; }
+    main { padding-bottom: 3rem; }
+}
+
+@media (max-width: 37.5rem) {
+    .site-header {
+        min-height: 3.5rem;
+        padding-inline: var(--gutter);
+        flex-wrap: wrap;
+    }
+
+    /* Keep all links available if scripts are disabled. */
+    .site-nav {
+        width: 100%;
+        gap: 0.5rem;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle:not([hidden]) {
+        display: grid;
+        place-items: center;
+        width: 2.75rem;
+        height: 2.75rem;
+        margin-right: -0.65rem;
+        padding: 0;
+        cursor: pointer;
+        color: #333;
+        background: transparent;
+        border: 0;
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+        display: block;
+        background: currentColor;
+        width: 1.35rem;
+        height: 2px;
+    }
+
+    .menu-toggle span { position: relative; }
+    .menu-toggle span::before, .menu-toggle span::after {
+        content: "";
+        position: absolute;
+        left: 0;
+    }
+
+    .menu-toggle span::before { transform: translateY(-0.4rem); }
+    .menu-toggle span::after { transform: translateY(0.4rem); }
+    .menu-toggle[aria-expanded="true"] span { background: transparent; }
+    .menu-toggle[aria-expanded="true"] span::before { transform: rotate(45deg); }
+    .menu-toggle[aria-expanded="true"] span::after { transform: rotate(-45deg); }
+
+    .menu-toggle:not([hidden]) + .site-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: min(16rem, 100%);
+        padding: 0.5rem var(--gutter) 0.8rem;
+        background: white;
+        box-shadow: 0 6px 14px rgb(0 0 0 / 10%);
+        text-align: right;
+    }
+
+    .menu-toggle[aria-expanded="true"] + .site-nav,
+    .site-nav a { display: block; }
+}

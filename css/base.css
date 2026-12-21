@@ -1,0 +1,60 @@
+/* The font files are served with the website, including when opened offline. */
+@font-face {
+    font-family: "Site Sans";
+    src: local("Lato Light"), local("Lato-Light"), url("../fonts/OpenSans-Light.woff2") format("woff2");
+    font-weight: 300;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Site Sans";
+    src: url("../fonts/Lato-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Site Sans";
+    src: url("../fonts/Lato-Italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Site Sans";
+    src: url("../fonts/Lato-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Site Sans";
+    src: url("../fonts/Lato-BoldItalic.woff2") format("woff2");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --accent: #226e93;
+    --link: #8d2424;
+    --line: #d7e1e6;
+    --gutter: clamp(1.25rem, 6vw, 5.75rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, ul, p { margin: 0; padding: 0; }
+
+body {
+    color: #212121;
+    background: white;
+    font: 1rem/1.65 "Site Sans", "Segoe UI", Arial, sans-serif;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+}
+
+a:hover, a:focus-visible { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+html { scroll-padding-top: 4.5rem; }
