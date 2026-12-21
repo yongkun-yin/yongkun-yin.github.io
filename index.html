@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,66 +11,60 @@
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/mobile.css">
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <div class="my_logo"><a href="index.html">Yongkun Yin</a></div>
-    <div class="nav">
-        <ul>
-            <span></span>
-            <li><a href="index.html" class="active">HOME</a></li>
-            <li><a href="cv-en.html">CV</a></li>
-            <li><a href="research-en.html">RESEARCH</a></li>
-            <li><a href="teaching-en.html">TEACHING</a></li>
-            <li><a href="contact-en.html">CONTACT</a></li>
-            <span></span>
-        </ul>
-    </div>
-    <!-- 移动端导航栏 -->
-    <div class="mobile">
-        <div class="btn"><img src="Documents/tab.png" alt=""></div>
-        <a href="main-en\index.html" class="logo-mb">Yongkun Yin</a>
-        <ul class="navigation" style="display: none;">
-            <li><a href="index.html" class="mb-active">HOME</a></li>
-            <li><a href="cv-en.html">CV</a></li>
-            <li><a href="research-en.html">RESEARCH</a></li>
-            <li><a href="teaching-en.html">TEACHING</a></li>
-            <li><a href="contact-en.html">CONTACT</a></li>
-        </ul>
-    </div>
-    <!-- content -->
-    <div class="home_content">
-        <div class="home_content_left"><img src="Documents/Cartoon_Yin.png" width="210" height="210"></div>
-        <div class="home_content_right">
-            <p>I am an Assistant Professor at the <a href="http://www.soe.sdu.edu.cn/" target="_blank"> School of Economics of Shandong University</a>.</p>
+    <header class="site-header">
+        <a class="site-name" href="index.html">Yongkun Yin</a>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu" hidden>
+            <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="cv-en.html">CV</a>
+            <a href="research-en.html">Research</a>
+            <a href="teaching-en.html">Teaching</a>
+        </nav>
+    </header>
 
-<!--  I received my PhD degree in Economics from <a href="https://www.cemfi.es/" target="_blank"> CEMFI</a> in 2023, working under the supervision of Prof. <a href="http://www.cemfi.es/%7Eguner/" target="_blank"> Nezih Guner</a>.  -->
+    <main class="home">
+        <h1>Yongkun Yin</h1>
+        <div class="profile">
+            <img class="portrait" src="Documents/Cartoon_Yin.png" width="1254" height="1254" alt="Cartoon portrait of Yongkun Yin" fetchpriority="high">
+            <div class="introduction">
+                <p>I am an Assistant Professor at the <a href="http://www.soe.sdu.edu.cn/" target="_blank" rel="noopener">School of Economics of Shandong University</a>.</p>
 
-            <br>
-            <strong>Research Interests: </strong>
-            <p>Labor economics, Macroeconomics</p>
-            <br>
-            <strong>Education: </strong>
-            <p>Ph.D. in Economics, CEMFI, 2023.</p>
-            <p>Committee: <a href="https://sites.google.com/view/sebastianfanelli/home" target="_blank">Sebastián Fanelli</a>, <a href="http://www.cemfi.es/%7Eguner/" target="_blank">Nezih Guner</a> (advisor), <a href="http://www.cemfi.es/%7Epijoan/Welcome.html" target="_blank">Josep Pijoan-Mas</a>.</p>
-            <br>
-            <a href="https://yongkun-yin.github.io/Documents/CV_Yin.pdf" target="_blank" class="home_link">My Curriculum Vitae</a>
+                <section>
+                    <h2>Research Interests</h2>
+                    <p>Labor economics, macroeconomics</p>
+                </section>
+
+                <section>
+                    <h2>Education</h2>
+                    <p>Ph.D. in Economics, CEMFI, 2023.</p>
+                    <p>Committee: <a href="https://sites.google.com/view/sebastianfanelli/home" target="_blank" rel="noopener">Sebastián Fanelli</a>, <a href="http://www.cemfi.es/%7Eguner/" target="_blank" rel="noopener">Nezih Guner</a> (main advisor), <a href="http://www.cemfi.es/%7Epijoan/Welcome.html" target="_blank" rel="noopener">Josep Pijoan-Mas</a>.</p>
+                </section>
+
+                <a class="cv-download" href="Documents/CV_Yin.pdf" target="_blank" rel="noopener">
+                    <svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.4" fill="none">
+                        <path d="M2.5 1.5h8l5 5v12h-13z M10.5 1.5v5h5 M5.5 10.5h7 M5.5 14h5"/>
+                    </svg>
+                    My Curriculum Vitae
+                </a>
+            </div>
         </div>
-    </div>
 
-    <!-- News -->
-    <div class="news_content">
-        <h2>News!</h2>
-        <ul>
-            <li>
-                My joint paper <a href="https://doi.org/10.1016/j.jinteco.2026.104311" target="_blank">Exporter Survival with Uncertainty and Experimentation </a> was accepted by the <em><span class="news_highlight">Journal of International Economics</span></em>.
-            </li>
-	    <li>
-                I will present my paper <a href="https://yongkun-yin.github.io/Documents/Missing_Women_Yin_2026.pdf" target="_blank">Missing Women: A Quantitative Analysis </a> at the <em><span class="news_highlight">2026 Annual Research Symposium in Economics and Finance</span></em> (Queen Mary University of London) on July 16-17.
-            </li>
-        </ul>
-    </div>
-
-    <div class="footer" style="margin-top: 100px;"></div>
+        <section class="news" aria-labelledby="news-title">
+            <h2 id="news-title">News</h2>
+            <ul>
+                <li>
+                    My joint paper <span class="news-paper">Old-Age Support and the Human Capital Costs of Migration Liberalization</span> was accepted by <em>Oxford Economic Papers</em>.
+                </li>
+                <li>
+                    My joint paper <a class="news-paper" href="https://doi.org/10.1016/j.jinteco.2026.104311" target="_blank" rel="noopener">Exporter Survival with Uncertainty and Experimentation</a> was accepted by the <em>Journal of International Economics</em>.
+                </li>
+            </ul>
+        </section>
+    </main>
 </body>
 </html>

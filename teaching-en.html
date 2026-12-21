@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,52 +7,49 @@
     <meta name="description" content="Yongkun Yin's personal website.">
     <meta name="google-site-verification" content="EQKOtK_6arMbtbZ6q673-Cu2gQ41AsAnywjwuPqi4_Y" />
     <meta name="google-site-verification" content="8yUyxVpvZGA0T0owXvJSOsar4BYf7vUhXiwfwfAPAzE" />
-    <title>Yongkun Yin</title>
+    <title>Teaching | Yongkun Yin</title>
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/mobile.css">
-    <script src="js/main.js"></script>
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <div class="my_logo"><a href="index.html">Yongkun Yin</a></div>
-    <div class="nav">
-        <ul>
-            <span></span>
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="cv-en.html">CV</a></li>
-            <li><a href="research-en.html">RESEARCH</a></li>
-            <li><a href="teaching-en.html" class="active">TEACHING</a></li>
-            <li><a href="contact-en.html">CONTACT</a></li>
-            <span></span>
-        </ul>
-    </div>
-    <!-- 移动端导航栏 -->
-    <div class="mobile">
-        <div class="btn"><img src="Documents/tab.png" alt=""></div>
-        <a href="index.html" class="logo-mb">Yongkun Yin</a>
-        <ul class="navigation" style="display: none;">
-            <li><a href="index.html">HOME</a></li>
-            <li><a href="cv-en.html">CV</a></li>
-            <li><a href="research-en.html">RESEARCH</a></li>
-            <li><a href="teaching-en.html"  class="mb-active">TEACHING</a></li>
-            <li><a href="contact-en.html">CONTACT</a></li>
-        </ul>
-    </div>
-    <!-- content -->
-    <div class="teaching">
-        <p class="te_title">Shandong University</p>
-        <li>Intermediate Macroeconomics, Spring 2024, 2025, 2026</li>
-        <li>Natural Resource and Environmental Economics, Spring 2025, 2026</li>
-        <p class="te_title">CEMFI (TA)</p>
-        <li>Macroeconomics I, Spring 2022</li>
-        <li>Macroeconomics II, Spring 2021</li>
-        <li>Microeconometrics, Fall 2019</li>
-        <p class="te_title">Xi'An Jiaotong University (TA)</p>
-        <li>University Economics, Spring 2015</li>
-        <li>Principles of Economics, Fall 2014</li>
-        <!-- <p class="te_title">Previously at Xi'An Jiaotong University (TA)</p> -->
-        <!-- <span>University Economics, Spring 2015, Principles of Economics, Fall 2014</span> -->
-    </div>
-    <div class="footer" style="margin-top: 100px;"></div>
+    <header class="site-header">
+        <a class="site-name" href="index.html">Yongkun Yin</a>
+        <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menu" hidden>
+            <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main">
+            <a href="index.html">Home</a>
+            <a href="cv-en.html">CV</a>
+            <a href="research-en.html">Research</a>
+            <a href="teaching-en.html" aria-current="page">Teaching</a>
+        </nav>
+    </header>
+
+    <main class="teaching" aria-label="Teaching">
+        <section>
+            <h2>Shandong University</h2>
+            <ul>
+                <li>Intermediate Macroeconomics, Spring 2024, 2025, 2026</li>
+                <li>Natural Resource and Environmental Economics, Spring 2025, 2026</li>
+            </ul>
+        </section>
+        <section>
+            <h2>CEMFI (TA)</h2>
+            <ul>
+                <li>Macroeconomics I, Spring 2022</li>
+                <li>Macroeconomics II, Spring 2021</li>
+                <li>Microeconometrics, Fall 2019</li>
+            </ul>
+        </section>
+        <section>
+            <h2>Xi'An Jiaotong University (TA)</h2>
+            <ul>
+                <li>University Economics, Spring 2015</li>
+                <li>Principles of Economics, Fall 2014</li>
+            </ul>
+        </section>
+    </main>
 </body>
 </html>
